@@ -1,14 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="data:,">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
     <main>
+        <header id="logo">
+            <img  src="assets/logo.svg" alt="">
+        </header>
         
+        <section id="shopping-list">
+            
+            <span> <- voltar</span>
+            <h1>Compras da semana</h1>
+
+            <div>
+                <input type="text" placeholder="Adicionar um novo item" id="new_item">
+                <button id="btn_new_item">Adicionar item</button>
+            </div>
+            
+            <ul id="items-list">
+                <li>
+                    <input type="checkbox" id="item1">
+                    <label for="item1">Pão de forma</label>
+                    <button class="delete-btn">
+                        <img src="assets/delete.svg" alt="">
+                    </button>
+                    
+                </li>
+
+                <li>
+                    <input type="checkbox" id="item2">
+                    <label for="item2">Café preto</label>
+                    <button class="delete-btn">
+                        <img src="assets/delete.svg" alt="">
+                    </button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="item3">
+                    <label for="item3">Suco de laranja</label>
+                    <button class="delete-btn">
+                        <img src="assets/delete.svg" alt="">
+                    </button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="item4">
+                    <label for="item4">Bolacha</label>
+                    <button class="delete-btn">
+                        <img src="assets/delete.svg" alt="">
+                    </button>
+                </li>
+            </ul>
+
+            <div id="notification">
+                <img src="assets/warning-circle.svg" alt="">
+                <span>O item foi removido da lista</span>
+                <span class="notification-btn">X</span>
+            </div>
+
+        </section>
     </main>
     <script src="script.js"></script>
 </body>
